@@ -1,0 +1,9 @@
+target/
+**/*.rs.bk
+*.log
+.env
+.direnv/
+.idea/
+*.swp
+*.swo
+.DS_Store
